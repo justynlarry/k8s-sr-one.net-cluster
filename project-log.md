@@ -16,7 +16,7 @@
 
 ### Day 3 - 05/30/2025
 - Initialize plan
-  - Set up Kube-VIP for shared ip address: 192.168.0.242 on all Control Nodes
+  - Set up Kube-VIP for shared ip address: 192.168.1.242 on all Control Nodes
   - Set up cluster on Red Two
   - Join Cluster as Control on Gold-Two and Blue-Two
   - Join Cluster as Worker on Gray-Three and Red-Three

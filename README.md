@@ -1,4 +1,12 @@
 # Highly Available Kubernetes Homelab
+
+> **Status: Completed / Decommissioned.** This was a homelab lab project — a
+> 5-node Kubernetes cluster (kubeadm, containerd) built across 4 Proxmox
+> hosts, demonstrating an HA control plane (kube-vip), bare-metal load
+> balancing (MetalLB), NGINX Ingress, and secure external exposure via
+> Cloudflare Tunnel with no inbound ports forwarded. The cluster itself has
+> since been torn down; this repo is kept as a record of the build.
+
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-ED1C24?style=for-the-badge&logo=proxmox&logoColor=white)
 ![Containerd](https://img.shields.io/badge/Containerd-575757?style=for-the-badge&logo=containerd&logoColor=white)
@@ -25,11 +33,11 @@ The cluster consists of five virtual machines hosted on Four Proxmox nodes, with
 
 ```
 Proxmox Host    VM Name        Role           IP Address (Example)
-red-one        red-two         Control-P      192.168.0.101
-red-one        red-three       Worker  	      192.168.0.102
-secondsun      gold-two	       Control        192.168.0.103
-hth            blue-two        Control        192.168.0.104
-deathStar      gray-three      Worker	      192.168.0.105
+proxmox-a      node-a          Control-P      192.168.1.101
+proxmox-a      node-b          Worker  	      192.168.1.102
+proxmox-b      node-c	       Control        192.168.1.103
+proxmox-c      node-d          Control        192.168.1.104
+proxmox-d      node-e	      Worker	      192.168.1.105
 ```
 
 ** Control-P (Primary Control Plane): This node initializes the cluster and is responsible for running control plane components.
